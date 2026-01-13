@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.nav-header {
+    border-top: 1px solid silver;
+    border-left: 1px solid silver;
+    border-right: 1px solid silver;
+    margin-top: 20px;
+    margin-inline: 20px;
+    height: 80px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+}
+
+.header1 {
+    display: flex;
+    align-items: center;
+}
+
+.menu-hbg {
+    border: none;
+    background: none;
+    font-size: 30px;
+    padding-top: 20px;
+    padding-left: 20px;
+}
+
+.yt-logo {
+    border: none;
+    background: none;
+    padding-top: 20px;
+    padding-left: 40px;
+    position: relative;
+}
+
+.yt-logo::after {
+    content: "TM";
+    color: gray;
+    opacity: 0.5;
+    position: absolute;
+    left: 200px;
+    height: 15px;
+    font-size: 10px;
+}
+
+.header2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-ip {
+    border-left: 0.1px solid silver;
+    width: 500px;
+    height: 40px;
+    border-radius: 20px 0px 0px 20px;
+    padding: 10px;
+    
+}
+
+.search-logo {
+    border-right: 0.1px solid silver;
+    width: 40px;
+    height: 40px;
+    border-radius: 0px 20px 20px 0px;
+}
+
+.mic-logo {
+    font-size: 15px;
+    margin-left: 10px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+    border: none;
+}
+
+.header3 {
+    display: flex;
+    gap: 20px;
+    background: none;
+    border: none;
+    margin-right: 20px;
+}
+
+.video-logo, .nontify-logo, .profile-logo {
+    font-size: 20px;
+    border: none;
+    background: none;
+    position: relative;
+}
+.profile-logo {
+    color: white;
+    background-color: purple;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    text-align: center;
+}
+
+.nontify-logo::after {
+    content: "9+";
+    color: white;
+    background-color: red;
+    border-radius: 10px;
+    position: absolute;
+    left: 12px;
+    bottom: 25px;
+    width: 20px;
+    height: 15px;
+    text-align: center;
+    font-size: 10px;
+}
+
+.menu-hbg:hover {
+    border-radius: 50%;
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+.mic-logo:hover {
+    border-radius: 50%;
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+.video-logo:hover {
+    border-radius: 50%;
+    opacity: 0.5;
+    cursor: pointer;
+}
+.nontify-logo:hover {
+    border-radius: 50%;
+    opacity: 0.5;
+    cursor: pointer;
+}
